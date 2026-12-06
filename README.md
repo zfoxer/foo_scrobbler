@@ -20,7 +20,7 @@ Code and releases live in the platform repos below.
 
 ### macOS
 - **Repo:** [foo_scrobbler_mac](https://github.com/zfoxer/foo_scrobbler_mac)  
-- **Release:** [2.0.3](https://github.com/zfoxer/foo_scrobbler_mac/releases/tag/v2.0.3)  
+- **Release:** [2.5.0](https://github.com/zfoxer/foo_scrobbler_mac/releases/tag/v2.5.0)  
 - **OS support:** macOS **11+** (Intel, ARM)
 
 ### Windows
@@ -43,7 +43,7 @@ Code and releases live in the platform repos below.
 ## Quick start
 1. In foobar2000: **Preferences → Components**
 2. Install the platform component (`.fb2k-component`) - Compile the source for fooyin and install
-3. Authenticate once with your Last.fm account via browser flow
+3. Authenticate once with your Last.fm account via browser flow (via token for ListenBrainz)
 4. Play music. Scrobbling happens automatically.
 
 ## Documentation
