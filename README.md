@@ -7,7 +7,7 @@
   <img src="assets/prefs_screen.png" alt="Foo Scrobbler screenshot" width="360" />
 </p>
 
-**Native Last.fm scrobbling for foobar2000.**  
+**Native Last.fm & ListenBrainz scrobbling for foobar2000.**  
 Runs inside foobar2000 (no wrappers), follows strict playback qualification rules, supports “Now Playing”, and keeps a local queue when you’re offline. One-time authentication, then it stays quiet. The fooyin source is ported from the foobar2000 source tree.
 
 **License:** MIT License  
@@ -25,7 +25,7 @@ Code and releases live in the platform repos below.
 
 ### Windows
 - **Repo:** [foo_scrobbler_win](https://github.com/zfoxer/foo_scrobbler_win)  
-- **Release:** [2.0.3](https://github.com/zfoxer/foo_scrobbler_win/releases/tag/v2.0.3)  
+- **Release:** [2.5.0](https://github.com/zfoxer/foo_scrobbler_win/releases/tag/v2.5.0)  
 - **OS support:** Windows **10** (x86, x64) and Windows **11** (x64, arm64ec) for foobar2000 v2.0+
 
 ### fooyin Player (Port)
