@@ -20,17 +20,17 @@ Code and releases live in the platform repos below.
 
 ### macOS
 - **Repo:** [foo_scrobbler_mac](https://github.com/zfoxer/foo_scrobbler_mac)  
-- **Release:** [2.5.0](https://github.com/zfoxer/foo_scrobbler_mac/releases/tag/v2.5.0)  
+- **Release:** [2.5.3](https://github.com/zfoxer/foo_scrobbler_mac/releases/tag/v2.5.3)  
 - **OS support:** macOS **11+** (Intel, ARM)
 
 ### Windows
 - **Repo:** [foo_scrobbler_win](https://github.com/zfoxer/foo_scrobbler_win)  
-- **Release:** [2.5.0](https://github.com/zfoxer/foo_scrobbler_win/releases/tag/v2.5.0)  
+- **Release:** [2.5.3](https://github.com/zfoxer/foo_scrobbler_win/releases/tag/v2.5.3)  
 - **OS support:** Windows **10** (x86, x64) and Windows **11** (x64, arm64ec) for foobar2000 v2.0+
 
 ### fooyin Player (Port)
 - **Repo:** [foo_scrobbler_yin](https://github.com/zfoxer/foo_scrobbler_yin)  
-- **Release:** [2.5.0](https://github.com/zfoxer/foo_scrobbler_yin/releases/tag/v2.5.0)  
+- **Release:** [2.5.3](https://github.com/zfoxer/foo_scrobbler_yin/releases/tag/v2.5.3)  
 - **OS support:** Linux (fooyin v0.14+)
 
 ## What it does
